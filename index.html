@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>minyahil_personal-portifol</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#" class="nav-logo" style="display: flex; align-items: center; gap: 8px; text-decoration: none;">
+                <img src="image/images/mine1-removebg-preview (1).png" alt="Gediyon Logo"
+                    style="height: 40px; width: 40px; border-radius: 50%; box-shadow: 0 2px 8px rgba(0,0,0,0.15); background: #1d1d1d;" />
+                <h2 class="logo-text"
+                    style="font-family: 'Pacifico', cursive; color: wheat; font-size: 2rem; letter-spacing: 2px; margin: 0; text-shadow: 1px 2px 8px #e0c097;">
+                    <span
+                        style="color: rgb(127, 246, 255); font-weight: bold; font-style: italic; font-size: 38px;">Min</span>yahil</span>
+                </h2>
+            </a>
+            <ul class="nav-menu">
+                <button id="menu-close-button" class="fas fa-times"></button>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <button id="menu-open-button" class="fas fa-bars"></button>
+        </nav>
+    </header>
+
+    <!-- Hero section -->
+    <section class="hero-section">
+        <div class="section-content">
+            <div class="hero-details">
+                <h2 class="title">well-come to Minyahil website</h2>
+                <h3 class="subtitle">make life easy!</h3>
+
+                <div class="allbody">
+                    <div class="continer">
+                        <span class="text first-text" style="color: burlywood;">I'm a</span>
+                        <span class="text second-text" style="color: rgb(18, 239, 239);"></span>
+                    </div>
+                </div>
+                <div class="buttons" style="padding: 35px;">
+                    <a href="#get" class="button order-now">Get Me Now</a>
+                    <a href="#contact" class="button contact-us">Contact me</a>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <img src="image/images/mine1-removebg-preview (1).png" alt="ged" class="hero-image" />
+            </div>
+        </div>
+    </section>
+
+    <!-- About section -->
+    <section class="about-section" id="about">
+        <div class="section-content">
+            <div class="about-image-wrapper">
+                <img src="image/images/mine1-removebg-preview (1).png" alt="About" class="about-image" />
+            </div>
+            <div class="about-details">
+                <h2 class="section-title">About Us</h2>
+                <p class="text">Hello my name is Minyahil- Adane. I am ethiopian coder. I am
+                    computer-science student, learn in wachamo university. </p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects section -->
+    <section class="projects-section" id="menu" style="background-color: #3b3838; box-sizing: border-bo;">
+        <div class="section-content">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-box">
+                    <h3 class="project-title">Portfolio Website</h3>
+                    <p class="project-desc">A personal portfolio website showcasing my skills and projects.</p>
+                    <button class="view-pdf-btn" data-pdf="pdf/DAA ch1 Elementary DSA Introduction .pdf">View
+                        PDF</button>
+                </div>
+                <div class="project-box">
+                    <h3 class="project-title">Mobile App</h3>
+                    <p class="project-desc">A cross-platform mobile app for productivity and task management.</p>
+                    <button class="view-pdf-btn" data-pdf="pdf/p2.pdf">View PDF</button>
+                </div>
+                <div class="project-box">
+                    <h3 class="project-title">Graphic Design</h3>
+                    <p class="project-desc">A collection of graphic design works and branding projects.</p>
+                    <button class="view-pdf-btn" data-pdf="pdf/p3.pdf">View PDF</button>
+                </div>
+                <div class="project-box">
+                    <h3 class="project-title">E-commerce Website</h3>
+                    <p class="project-desc">A modern e-commerce platform with payment integration.</p>
+                    <button class="view-pdf-btn" data-pdf="pdf/p4.pdf">View PDF</button>
+                </div>
+                <div class="project-box">
+                    <h3 class="project-title">Blog Platform</h3>
+                    <p class="project-desc">A full-featured blog platform with user authentication.</p>
+                    <button class="view-pdf-btn" data-pdf="pdf/p5.pdf">View PDF</button>
+                </div>
+                <div class="project-box">
+                    <h3 class="project-title">Landing Page</h3>
+                    <p class="project-desc">A responsive landing page for product marketing.</p>
+                    <button class="view-pdf-btn" data-pdf="pdf/pmid.pdf">View PDF</button>
+                </div>
+            </div>
+        </div>
+        <!-- Modal for PDF preview -->
+        <div id="pdf-modal" class="pdf-modal" style="display:none;">
+            <div class="pdf-modal-content">
+                <span class="pdf-modal-close" id="pdf-modal-close">&times;</span>
+                <iframe id="pdf-frame" src="" width="100%" height="600px" style="border:none;"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!--contact section-->
+    <section class="contact-section" id="contact" style="background-color: #3f3737; color: rgb(193, 202, 210);">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="section-content" id="get">
+            <ul class="contact-info-list">
+                <li class="contact-info">
+                    <i class="fa-solid fa-location-crosshairs"></i>
+                    <p>Ethiopia, sidama ,Hawassa</p>
+                </li>
+                <li class="contact-info">
+                    <i class="fa-regular fa-envelope"></i>
+                    <p>minyahiladane5@gmail.com</p>com</p>
+                </li>
+                <li class="contact-info">
+                    <i class="fa-solid fa-phone"></i>
+                    <p>(+251) 926148448</p>
+                </li>
+                <li class="contact-info">
+                    <i class="fa-regular fa-clock"></i>
+                    <p>Monday - Friday: 12:00 AM - 4:00 PM</p>
+                </li>
+                <li class="contact-info">
+                    <i class="fa-regular fa-clock"></i>
+                    <p>Saturday: 8:00 AM - 4:00 PM</p>
+                </li>
+                <li class="contact-info">
+                    <i class="fa-regular fa-clock"></i>
+                    <p>Sunday: Closed</p>
+                </li>
+                <li class="contact-info">
+                    <i class="fa-solid fa-globe"></i>
+                    <p>www.minyahaladanepersonalportifol.com</p>
+                </li>
+            </ul>
+            <!-- Form now points to PHP -->
+            <!-- Form now correctly points to FormSubmit with your email -->
+            <form action="https://formsubmit.co/minyahiladane5@gmail.com" method="POST" class="contact-form">
+                <input type="text" name="name" placeholder="Your name" class="form-input" required />
+                <input type="email" name="email" placeholder="Your email" class="form-input" required />
+                <textarea name="message" placeholder="Your message" class="form-input" required></textarea>
+
+                <!-- Honeypot for spam (keep this—bots fill it, you filter if needed) -->
+                <input type="text" name="_gotcha" style="display:none !important;" />
+
+                <!-- NEW: Prevent redirect—stays on your site and shows success message -->
+                <input type="hidden" name="_next" value="https://yourwebsite.com#contact" />
+                <!-- Change to your actual URL; use #contact to stay on same page -->
+
+                <!-- NEW: Custom email subject (optional, but nice) -->
+                <input type="hidden" name="_subject" value="New Contact Form Submission from Minyahil's Portfolio" />
+
+                <!-- NEW: Disable reCAPTCHA if you want (optional—not recommended for spam protection) -->
+                <input type="hidden" name="_captcha" value="false" />
+
+                <!-- Optional: Blacklist spam words (e.g., "viagra, casino") -->
+                <input type="hidden" name="_blacklist" value="spam, viagra, casino" />
+
+                <button type="submit" class="button submit-button"
+                    style="background-color: rgb(59, 185, 185);">Submit</button>
+            </form>
+
+            <!-- Your existing success/error divs (they'll show via _next or JS if you add it) -->
+            <div id="form-message"
+                style="display:none; color: green; margin-top: 10px; text-align: center; font-weight: bold;">Thanks!
+                I'll get back to you soon.</div>
+            <div id="form-error"
+                style="display:none; color: red; margin-top: 10px; text-align: center; font-weight: bold;">Oops! Please
+                check your details and try again.</div>
+            <!-- Success message (hidden until PHP redirect) -->
+            <div id="form-message"
+                style="display:none; color: green; margin-top: 10px; text-align: center; font-weight: bold;">Thanks!
+                I'll get back to you soon.</div>
+            <!-- Error message (new: for validation/spam) -->
+            <div id="form-error"
+                style="display:none; color: red; margin-top: 10px; text-align: center; font-weight: bold;">Oops! Please
+                check your details and try again.</div>
+        </div>
+    </section>
+
+    <!-- Footer section -->
+    <footer class="footer-section">
+        <div class="section-content">
+            <p class="copyright-text">© 2018 minyahil portifol Personal_potifol</p>
+            <div class="social-link-list">
+                <a href="https://web.facebook.com/me/" class="social-link" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="https://t.me/@minyahil_1" class="social-link" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-telegram"></i>
+                </a>
+                <a href="tel:251926148448" class="social-link"><i class="fa-solid fa-phone"></i></a>
+
+
+
+
+                <a href="mailto:minyahiladane5@gmail.com" class="social-link" target="_blank" rel="noopener">
+                    <i class="fa-regular fa-envelope"></i>
+                    <span style="margin-left: 8px;"></span>
+                </a>
+            </div>
+            <p class="policy-text">
+                <a href="#" class="policy-link">Privacy policy</a>
+                <span class="separator">•</span>
+                <a href="#" class="policy-link">Refund policy</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
